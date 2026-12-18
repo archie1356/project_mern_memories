@@ -3,3 +3,7 @@ export const UPDATE = 'UPDATE';
 export const DELETE = 'DELETE';
 export const FETCH_ALL = 'FETCH_ALL';
 export const LIKE = 'LIKE';
+export const FETCH_START = 'FETCH_START';
+export const FETCH_ERROR = 'FETCH_ERROR';
+export const SET_ERROR = 'SET_ERROR';
+export const CLEAR_ERROR = 'CLEAR_ERROR';

@@ -19,6 +19,10 @@ export default makeStyles((theme) => ({
     width: '97%',
     margin: '10px 0',
   },
+  imageWarning: {
+    color: '#8a5a00',
+    marginTop: 6,
+  },
   buttonSubmit: {
     marginBottom: 10,
   },

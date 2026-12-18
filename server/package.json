@@ -5,14 +5,20 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "nodemon index.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test:api": "node --test tests/api.test.mjs"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "body-parser": "^1.19.0",
     "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
     "express": "^4.17.1",
     "mongoose": "^5.9.29"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
